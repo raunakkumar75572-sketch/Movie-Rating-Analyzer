@@ -6,7 +6,8 @@ Built for *Programming Fundamentals and Logic Building Using Python* (PS 33) by 
 
 ## Features
 
-- Validates ratings (must be a number from 0 to 10) and rejects empty names
+- Validates ratings (must be a number fro
+  m 0 to 10) and rejects empty names
 - Categories: Masterpiece (9+), Great (7.5+), Good (6+), Average (4+), Poor
 - Shows total, average, highest and lowest rating
 - Category breakdown with a simple `#` bar display
@@ -34,3 +35,10 @@ Verdict: You mostly watch good movies.
 ## Limitations
 
 Data is not saved after the program closes, and there is no GUI.
+
+Project Mentor
+Mentored by: Mr. Satyaprakash Sethy
+
+GitHub: @SATYAPRAKASHSETHY
+
+Role: Python Mentor / Technical Guide
